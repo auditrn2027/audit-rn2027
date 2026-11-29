@@ -64,7 +64,7 @@ Le recueil est structuré en quatre grands ensembles interconnectés :
 
 ### A. Le Tableau Exhaustif Global
 Une grande matrice tabulaire recensant les **25 mesures programmatiques majeures**, déclinées en 5 colonnes analytiques : proposition, source officielle RN, véhicule juridique & faisabilité, chiffrages budgétaires confrontés, et contre-arguments d'autorité avec liens directs.  
-👉 [Consulter la matrice : Tableau Exhaustif Global](/TABLEAU_OFFICIEL_RN_2027)
+👉 [Consulter la matrice : Tableau Exhaustif Global](https://audit-rn2027.fr/TABLEAU_OFFICIEL_RN_2027)
 
 ### B. Les 14 Dossiers Thématiques à Triple Volet (Lecture Verticale : Exposé + Examen Critique + Échanges Dialectiques)
 Pour répondre aux situations réelles de débat (en plateau, à la radio ou en famille, où la discussion s'engage par thème), chacun des **14 grands thèmes du programme** suit un cheminement intellectuel progressif en trois volets :
@@ -73,33 +73,33 @@ Pour répondre aux situations réelles de débat (en plateau, à la radio ou en 
 - 📊 **Volet III — Échanges Dialectiques & Analyse Contradictoire** : Thèse (Position et justification du RN) ➔ Antithèse (Objections institutionnelles et chiffrages) ➔ Réplique (Arguments complémentaires et défense du RN) ➔ Bilan technique & Points de vigilance.
 
 Les 14 dossiers couvrent l'intégralité du champ programmatique :
-1. [01. Pouvoir d'achat, salaires & fiscalité](/01_pouvoir_d_achat_fiscalite)
-2. [02. Retraites & emploi (actualisé de la conférence du 17 novembre 2026)](/09_retraites_emploi)
-3. [03. Immigration, asile & nationalité](/02_immigration_nationalite)
-4. [04. Sécurité, justice & prisons](/03_securite_justice)
-5. [05. Énergie, nucléaire, climat & mobilités](/04_energie_climat_agriculture)
-6. [06. Agriculture & souveraineté alimentaire](/10_agriculture_alimentation)
-7. [07. Institutions, référendum (Art. 11) & règle d'or](/05_institutions_democratie)
-8. [08. Santé, hôpital public & déserts médicaux](/06_sante_services_publics)
-9. [09. Logement social, DPE & territoires](/11_logement_territoires)
-10. [10. Éducation, école & apprentissage](/07_education_culture)
-11. [11. Culture, patrimoine & audiovisuel public](/12_culture_patrimoine_medias)
-12. [12. Industrie, TPE/PME & patriotisme économique](/13_industrie_entreprises)
-13. [13. Union européenne, budget UE (11 Md€) & défense / OTAN](/08_international_defense_ue)
-14. [14. Outre-mer, vie chère & continuité territoriale](/14_outre_mer)
+1. [01. Pouvoir d'achat, salaires & fiscalité](https://audit-rn2027.fr/01_pouvoir_d_achat_fiscalite)
+2. [02. Retraites & emploi (actualisé de la conférence du 17 novembre 2026)](https://audit-rn2027.fr/09_retraites_emploi)
+3. [03. Immigration, asile & nationalité](https://audit-rn2027.fr/02_immigration_nationalite)
+4. [04. Sécurité, justice & prisons](https://audit-rn2027.fr/03_securite_justice)
+5. [05. Énergie, nucléaire, climat & mobilités](https://audit-rn2027.fr/04_energie_climat_agriculture)
+6. [06. Agriculture & souveraineté alimentaire](https://audit-rn2027.fr/10_agriculture_alimentation)
+7. [07. Institutions, référendum (Art. 11) & règle d'or](https://audit-rn2027.fr/05_institutions_democratie)
+8. [08. Santé, hôpital public & déserts médicaux](https://audit-rn2027.fr/06_sante_services_publics)
+9. [09. Logement social, DPE & territoires](https://audit-rn2027.fr/11_logement_territoires)
+10. [10. Éducation, école & apprentissage](https://audit-rn2027.fr/07_education_culture)
+11. [11. Culture, patrimoine & audiovisuel public](https://audit-rn2027.fr/12_culture_patrimoine_medias)
+12. [12. Industrie, TPE/PME & patriotisme économique](https://audit-rn2027.fr/13_industrie_entreprises)
+13. [13. Union européenne, budget UE (11 Md€) & défense / OTAN](https://audit-rn2027.fr/08_international_defense_ue)
+14. [14. Outre-mer, vie chère & continuité territoriale](https://audit-rn2027.fr/14_outre_mer)
 
 ### C. Les 6 Analyses Approfondies Transversales (Lecture Horizontale)
 Six approches transversales d'évaluation critique permettent de croiser l'ensemble des thèmes :
-1. [01. Échelle de Verrou Juridique](/p1_echelle_de_verrou_juridique_&_faisabilite_institutionnelle) : Classification par niveau d'obstacle selon la hiérarchie des normes (Kelsen).
-2. [02. Retours d'Expérience Empiriques](/p2_les_retours_d_experience_empiriques) : Évaluation ex-ante vs ex-post sur 8 précédents historiques réels.
-3. [03. Matrice des Impacts Distributifs](/p3_matrice_des_impacts_distributifs) : Incidence socio-économique par déciles de revenus (D1 à D10) et territoires.
-4. [04. Débat Contradictoire Complet](/p4_debat_contradictoire_complet) : Confrontation dialectique en 4 temps (Thèse RN, Objection d'autorité, Réplique RN, Bilan technique).
-5. [05. Tensions & Contradictions Internes](/p5_tensions_et_contradictions_internes) : Analyse de cohérence systémique entre engagements concurrents.
-6. [06. Matrice de Restitution Opérationnelle](/p6_matrice_de_restitution_&_synthese_operationnelle) : Cartographie en 4 cadrans décisionnels et cadrage macro-économique.
+1. [01. Échelle de Verrou Juridique](https://audit-rn2027.fr/p1_echelle_de_verrou_juridique_&_faisabilite_institutionnelle) : Classification par niveau d'obstacle selon la hiérarchie des normes (Kelsen).
+2. [02. Retours d'Expérience Empiriques](https://audit-rn2027.fr/p2_les_retours_d_experience_empiriques) : Évaluation ex-ante vs ex-post sur 8 précédents historiques réels.
+3. [03. Matrice des Impacts Distributifs](https://audit-rn2027.fr/p3_matrice_des_impacts_distributifs) : Incidence socio-économique par déciles de revenus (D1 à D10) et territoires.
+4. [04. Débat Contradictoire Complet](https://audit-rn2027.fr/p4_debat_contradictoire_complet) : Confrontation dialectique en 4 temps (Thèse RN, Objection d'autorité, Réplique RN, Bilan technique).
+5. [05. Tensions & Contradictions Internes](https://audit-rn2027.fr/p5_tensions_et_contradictions_internes) : Analyse de cohérence systémique entre engagements concurrents.
+6. [06. Matrice de Restitution Opérationnelle](https://audit-rn2027.fr/p6_matrice_de_restitution_&_synthese_operationnelle) : Cartographie en 4 cadrans décisionnels et cadrage macro-économique.
 
 ### D. Le Volet Probité & Contentieux Judiciaire (2016-2026)
 L'évaluation d'un prétendant à l'exercice de l'autorité de l'État ne pouvant se dissocier de son rapport à la légalité républicaine et aux deniers publics, un répertoire factuel recense les décisions de justice prononcées à l'encontre de la personne morale du parti et de ses cadres dirigeants.  
-👉 [Consulter le répertoire : Condamnations Judiciaires RN (2016-2026)](/condamnations_judiciaires_rn_2016_2026)
+👉 [Consulter le répertoire : Condamnations Judiciaires RN (2016-2026)](https://audit-rn2027.fr/condamnations_judiciaires_rn_2016_2026)
 Ce volet obéit à une stricte déontologie juridique :
 * **Factualité du greffe :** Seules les décisions de justice prononcées sont répertoriées, avec mention explicite du statut procédural et respect impératif de la présomption d'innocence pour les voies de recours en cours.
 * **Contradictoire consigné :** La position constante du parti — dénonçant une judiciarisation politique du débat électoral — y est expressément rappelée, afin de distinguer l'analyse factuelle des controverses d'opinion.
@@ -506,7 +506,7 @@ Ce document recense les textes officiels, propositions de lois, manifestes et do
 ## 5. Répertoire Judiciaire Officiel (2016 – 2026)
 
 L'inventaire complet des condamnations pénales, financières et administratives définitives ou frappées de recours visant la personne morale du FN/RN, ses dirigeants et ses élus est consigné dans le document dédié :
-* **Répertoire détaillé** : [`condamnations_judiciaires_rn_2016_2026.md`](/condamnations_judiciaires_rn_2016_2026)
+* **Répertoire détaillé** : [`condamnations_judiciaires_rn_2016_2026.md`](https://audit-rn2027.fr/condamnations_judiciaires_rn_2016_2026)
 * **Affaire des « Kits de campagne » (Arrêt définitif de la Cour de cassation du 19 juin 2024)** : <a href="https://www.lemonde.fr/societe/article/2024/06/19/affaire-des-kits-de-campagne-la-condamnation-du-rn-definitivement-confirmee-en-cassation_6241315_3224.html" target="_blank" rel="noopener noreferrer">Arrêt de rejet de la Cour de cassation condamnant le RN pour recel d'abus de biens sociaux et ses mandataires pour escroquerie</a>.
 * **Affaire des assistants parlementaires européens (Jugement du 31 mars 2025 & Arrêt d'appel du 7 juillet 2026)** : Condamnation en première instance par la 11e chambre du Tribunal correctionnel de Paris (31 mars 2025) et confirmation de culpabilité par la Cour d'appel de Paris (7 juillet 2026, après audiences du 13 janvier au 12 février 2026, frappée d'un pourvoi en cassation) : <a href="https://www.leclubdesjuristes.com/justice/affaire-des-assistants-parlementaires-du-fn-coup-darret-a-la-candidature-de-marine-le-pen-16827/" target="_blank" rel="noopener noreferrer">Analyse juridique du jugement du 31 mars 2025 (Le Club des Juristes)</a> et <a href="https://www.publicsenat.fr/actualites/politique/marine-le-pen-sera-jugee-en-appel-du-13-janvier-au-12-fevrier-2026-dans-laffaire-des-assistants-parlementaires-du-fn" target="_blank" rel="noopener noreferrer">Procès en appel 2026 devant la Cour d'appel de Paris (Public Sénat)</a>.
 
@@ -666,10 +666,10 @@ Le Rassemblement national place le pouvoir d'achat au premier rang de ses priori
 
 > [!TIP]
 > **🔗 Pour approfondir dans les Analyses Transversales :**
-> - **Faisabilité juridique détaillée** : [01. Échelle de Verrou Juridique](/p1_echelle_de_verrou_juridique_&_faisabilite_institutionnelle)
-> - **Bilans historiques (TVA 2009, Carburants 2022, Pologne 2019)** : [02. Retours d'Expérience Empiriques](/p2_les_retours_d_experience_empiriques)
-> - **Gagnants et perdants par décile (D1 à D10)** : [03. Matrice des Impacts Distributifs](/p3_matrice_des_impacts_distributifs)
-> - **Tableau budgétaire consolidé** : [Tableau Exhaustif Global](/TABLEAU_OFFICIEL_RN_2027)
+> - **Faisabilité juridique détaillée** : [01. Échelle de Verrou Juridique](https://audit-rn2027.fr/p1_echelle_de_verrou_juridique_&_faisabilite_institutionnelle)
+> - **Bilans historiques (TVA 2009, Carburants 2022, Pologne 2019)** : [02. Retours d'Expérience Empiriques](https://audit-rn2027.fr/p2_les_retours_d_experience_empiriques)
+> - **Gagnants et perdants par décile (D1 à D10)** : [03. Matrice des Impacts Distributifs](https://audit-rn2027.fr/p3_matrice_des_impacts_distributifs)
+> - **Tableau budgétaire consolidé** : [Tableau Exhaustif Global](https://audit-rn2027.fr/TABLEAU_OFFICIEL_RN_2027)
 
 
 ================================================================================
@@ -795,10 +795,10 @@ Le Rassemblement national fait de l'abrogation de la réforme Borne de 2023 (rec
 
 > [!TIP]
 > **🔗 Pour approfondir dans les Analyses Transversales :**
-> - **Analyse du verrou européen CJUE Griesmar (C-366/99)** : [01. Échelle de Verrou Juridique](/p1_echelle_de_verrou_juridique_&_faisabilite_institutionnelle)
-> - **Impact sur les femmes, les seniors et les apprentis** : [03. Matrice des Impacts Distributifs](/p3_matrice_des_impacts_distributifs)
-> - **Débat contradictoire intégral (Débat 2)** : [04. Débat Contradictoire Complet](/p4_debat_contradictoire_complet)
-> - **Tableau comparatif des chiffrages COR / Cnav** : [Tableau Exhaustif Global (Section 2)](/TABLEAU_OFFICIEL_RN_2027#section-2)
+> - **Analyse du verrou européen CJUE Griesmar (C-366/99)** : [01. Échelle de Verrou Juridique](https://audit-rn2027.fr/p1_echelle_de_verrou_juridique_&_faisabilite_institutionnelle)
+> - **Impact sur les femmes, les seniors et les apprentis** : [03. Matrice des Impacts Distributifs](https://audit-rn2027.fr/p3_matrice_des_impacts_distributifs)
+> - **Débat contradictoire intégral (Débat 2)** : [04. Débat Contradictoire Complet](https://audit-rn2027.fr/p4_debat_contradictoire_complet)
+> - **Tableau comparatif des chiffrages COR / Cnav** : [Tableau Exhaustif Global (Section 2)](https://audit-rn2027.fr/TABLEAU_OFFICIEL_RN_2027#section-2)
 
 
 ================================================================================
@@ -918,9 +918,9 @@ Présenté par Marine Le Pen comme **l'acte fondateur des 100 premiers jours de 
 
 > [!TIP]
 > **🔗 Pour approfondir dans les Analyses Transversales :**
-> - **Pourquoi le référendum art. 11 est bloqué avant scrutin (*Hauchemaille* & *RIP 2024*)** : [Dossier 07 : Institutions](/05_institutions_democratie) & [04. Débat Contradictoire (Débat 3)](/p4_debat_contradictoire_complet#debat-3)
-> - **Bilan chiffré du Brexit et du non-Schengen** : [02. Retours d'Expérience Empiriques (Cas 6)](/p2_les_retours_d_experience_empiriques#cas-6)
-> - **Paradoxe du BTP et des 15 000 médecins PADHUE** : [05. Tensions et Contradictions Internes (Tension 1)](/p5_tensions_et_contradictions_internes#tension-1)
+> - **Pourquoi le référendum art. 11 est bloqué avant scrutin (*Hauchemaille* & *RIP 2024*)** : [Dossier 07 : Institutions](https://audit-rn2027.fr/05_institutions_democratie) & [04. Débat Contradictoire (Débat 3)](https://audit-rn2027.fr/p4_debat_contradictoire_complet#debat-3)
+> - **Bilan chiffré du Brexit et du non-Schengen** : [02. Retours d'Expérience Empiriques (Cas 6)](https://audit-rn2027.fr/p2_les_retours_d_experience_empiriques#cas-6)
+> - **Paradoxe du BTP et des 15 000 médecins PADHUE** : [05. Tensions et Contradictions Internes (Tension 1)](https://audit-rn2027.fr/p5_tensions_et_contradictions_internes#tension-1)
 
 
 ================================================================================
@@ -1036,9 +1036,9 @@ Le Rassemblement national érige la sécurité en « première des libertés » 
 
 > [!TIP]
 > **🔗 Pour approfondir dans les Analyses Transversales :**
-> - **Analyse des verrous constitutionnels (PFRLR 2002, Art. 8 DDHC, Art. 2 & 3 CEDH)** : [01. Échelle de Verrou Juridique](/p1_echelle_de_verrou_juridique_&_faisabilite_institutionnelle)
-> - **Bilans complets de la Loi Dati (2007), Loi Ciotti (2010) et Loi Cazeneuve (2017)** : [02. Retours d'Expérience Empiriques](/p2_les_retours_d_experience_empiriques)
-> - **Synthèse budgétaire du plan pénitentiaire** : [Tableau Exhaustif Global (Section 4)](/TABLEAU_OFFICIEL_RN_2027#section-4)
+> - **Analyse des verrous constitutionnels (PFRLR 2002, Art. 8 DDHC, Art. 2 & 3 CEDH)** : [01. Échelle de Verrou Juridique](https://audit-rn2027.fr/p1_echelle_de_verrou_juridique_&_faisabilite_institutionnelle)
+> - **Bilans complets de la Loi Dati (2007), Loi Ciotti (2010) et Loi Cazeneuve (2017)** : [02. Retours d'Expérience Empiriques](https://audit-rn2027.fr/p2_les_retours_d_experience_empiriques)
+> - **Synthèse budgétaire du plan pénitentiaire** : [Tableau Exhaustif Global (Section 4)](https://audit-rn2027.fr/TABLEAU_OFFICIEL_RN_2027#section-4)
 
 
 ================================================================================
@@ -1153,9 +1153,9 @@ Le Rassemblement national oppose à « l'écologie punitive » européenne une *
 
 > [!TIP]
 > **🔗 Pour approfondir dans les Analyses Transversales :**
-> - **Bilan de « l'exception ibérique » espagnole** : [02. Retours d'Expérience Empiriques (Cas 5)](/p2_les_retours_d_experience_empiriques#cas-5)
-> - **Débat contradictoire sur l'électricité et la TVA énergie** : [04. Débat Contradictoire Complet (Débat 4)](/p4_debat_contradictoire_complet#debat-4)
-> - **Dilemme du « Mur énergétique 2027-2037 »** : [05. Tensions et Contradictions Internes (Tension 2)](/p5_tensions_et_contradictions_internes#tension-2)
+> - **Bilan de « l'exception ibérique » espagnole** : [02. Retours d'Expérience Empiriques (Cas 5)](https://audit-rn2027.fr/p2_les_retours_d_experience_empiriques#cas-5)
+> - **Débat contradictoire sur l'électricité et la TVA énergie** : [04. Débat Contradictoire Complet (Débat 4)](https://audit-rn2027.fr/p4_debat_contradictoire_complet#debat-4)
+> - **Dilemme du « Mur énergétique 2027-2037 »** : [05. Tensions et Contradictions Internes (Tension 2)](https://audit-rn2027.fr/p5_tensions_et_contradictions_internes#tension-2)
 
 
 ================================================================================
@@ -1270,9 +1270,9 @@ Le Rassemblement national place l'agriculture au cœur de la souveraineté natio
 
 > [!TIP]
 > **🔗 Pour approfondir dans les Analyses Transversales :**
-> - **Mécanisme juridique de la retenue automatique sur la PAC (Arrêt *Turów* & Règlement 609/2014)** : [04. Débat Contradictoire Complet (Débat 6)](/p4_debat_contradictoire_complet#debat-6)
-> - **Contradiction entre soutien agricole et guerre budgétaire européenne** : [05. Tensions et Contradictions Internes (Tension 5)](/p5_tensions_et_contradictions_internes#tension-5)
-> - **Tableau budgétaire Agriculture** : [Tableau Exhaustif Global (Section 6)](/TABLEAU_OFFICIEL_RN_2027#section-6)
+> - **Mécanisme juridique de la retenue automatique sur la PAC (Arrêt *Turów* & Règlement 609/2014)** : [04. Débat Contradictoire Complet (Débat 6)](https://audit-rn2027.fr/p4_debat_contradictoire_complet#debat-6)
+> - **Contradiction entre soutien agricole et guerre budgétaire européenne** : [05. Tensions et Contradictions Internes (Tension 5)](https://audit-rn2027.fr/p5_tensions_et_contradictions_internes#tension-5)
+> - **Tableau budgétaire Agriculture** : [Tableau Exhaustif Global (Section 6)](https://audit-rn2027.fr/TABLEAU_OFFICIEL_RN_2027#section-6)
 
 
 ================================================================================
@@ -1387,9 +1387,9 @@ Le Rassemblement national entend mettre fin à ce qu'il qualifie de « gouvernem
 
 > [!TIP]
 > **🔗 Pour approfondir dans les Analyses Transversales :**
-> - **Hiérarchie des normes et pyramide de Kelsen** : [01. Échelle de Verrou Juridique](/p1_echelle_de_verrou_juridique_&_faisabilite_institutionnelle)
-> - **Débat contradictoire sur l'Article 11** : [04. Débat Contradictoire Complet (Débat 3)](/p4_debat_contradictoire_complet#debat-3)
-> - **Textes intégraux des PPLC n° 2120, n° 639 et n° 62** : [Sources & Textes Officiels](/SOURCES_ET_REFERENCES#pplc)
+> - **Hiérarchie des normes et pyramide de Kelsen** : [01. Échelle de Verrou Juridique](https://audit-rn2027.fr/p1_echelle_de_verrou_juridique_&_faisabilite_institutionnelle)
+> - **Débat contradictoire sur l'Article 11** : [04. Débat Contradictoire Complet (Débat 3)](https://audit-rn2027.fr/p4_debat_contradictoire_complet#debat-3)
+> - **Textes intégraux des PPLC n° 2120, n° 639 et n° 62** : [Sources & Textes Officiels](https://audit-rn2027.fr/SOURCES_ET_REFERENCES#pplc)
 
 
 ================================================================================
@@ -1484,9 +1484,9 @@ Le Rassemblement national attribue la crise de l'hôpital public et l'extension 
 
 > [!TIP]
 > **🔗 Pour approfondir dans les Analyses Transversales :**
-> - **Le paradoxe hospitalier des médecins PADHUE** : [05. Tensions et Contradictions Internes (Tension 1)](/p5_tensions_et_contradictions_internes#tension-1)
-> - **Le rapport Évin-Stefanini sur l'AME et la saturation des urgences** : [Dossier 03 : Immigration](/02_immigration_nationalite)
-> - **Tableau budgétaire Santé** : [Tableau Exhaustif Global (Section 8)](/TABLEAU_OFFICIEL_RN_2027#section-8)
+> - **Le paradoxe hospitalier des médecins PADHUE** : [05. Tensions et Contradictions Internes (Tension 1)](https://audit-rn2027.fr/p5_tensions_et_contradictions_internes#tension-1)
+> - **Le rapport Évin-Stefanini sur l'AME et la saturation des urgences** : [Dossier 03 : Immigration](https://audit-rn2027.fr/02_immigration_nationalite)
+> - **Tableau budgétaire Santé** : [Tableau Exhaustif Global (Section 8)](https://audit-rn2027.fr/TABLEAU_OFFICIEL_RN_2027#section-8)
 
 
 ================================================================================
@@ -1598,9 +1598,9 @@ Le Rassemblement national aborde la crise du logement sous le double angle de la
 
 > [!TIP]
 > **🔗 Pour approfondir dans les Analyses Transversales :**
-> - **Débat contradictoire sur la Priorité nationale (HLM, APL, RSA)** : [04. Débat Contradictoire Complet (Débat 5)](/p4_debat_contradictoire_complet#debat-5)
-> - **Impact du siphonage du 1 % logement et du FNAL du 17 nov. 2026** : [Dossier 02 : Retraites & Emploi](/09_retraites_emploi)
-> - **Bilan distributif locataires vs propriétaires** : [03. Matrice des Impacts Distributifs](/p3_matrice_des_impacts_distributifs)
+> - **Débat contradictoire sur la Priorité nationale (HLM, APL, RSA)** : [04. Débat Contradictoire Complet (Débat 5)](https://audit-rn2027.fr/p4_debat_contradictoire_complet#debat-5)
+> - **Impact du siphonage du 1 % logement et du FNAL du 17 nov. 2026** : [Dossier 02 : Retraites & Emploi](https://audit-rn2027.fr/09_retraites_emploi)
+> - **Bilan distributif locataires vs propriétaires** : [03. Matrice des Impacts Distributifs](https://audit-rn2027.fr/p3_matrice_des_impacts_distributifs)
 
 
 ================================================================================
@@ -1714,9 +1714,9 @@ Le Rassemblement national prône le retour à l'**« Instruction publique »** r
 
 > [!TIP]
 > **🔗 Pour approfondir dans les Analyses Transversales :**
-> - **Bilan de la loi Ciotti (2010-2013) sur la suspension des allocations pour absentéisme** : [02. Retours d'Expérience Empiriques (Cas 2)](/p2_les_retours_d_experience_empiriques#cas-2)
-> - **Siphonage de la formation professionnelle du 17 nov. 2026** : [Dossier 02 : Retraites & Emploi](/09_retraites_emploi)
-> - **Tableau budgétaire Éducation** : [Tableau Exhaustif Global (Section 9)](/TABLEAU_OFFICIEL_RN_2027#section-9)
+> - **Bilan de la loi Ciotti (2010-2013) sur la suspension des allocations pour absentéisme** : [02. Retours d'Expérience Empiriques (Cas 2)](https://audit-rn2027.fr/p2_les_retours_d_experience_empiriques#cas-2)
+> - **Siphonage de la formation professionnelle du 17 nov. 2026** : [Dossier 02 : Retraites & Emploi](https://audit-rn2027.fr/09_retraites_emploi)
+> - **Tableau budgétaire Éducation** : [Tableau Exhaustif Global (Section 9)](https://audit-rn2027.fr/TABLEAU_OFFICIEL_RN_2027#section-9)
 
 
 ================================================================================
@@ -1824,8 +1824,8 @@ Le Rassemblement national oppose la **sauvegarde du patrimoine historique et mon
 
 > [!TIP]
 > **🔗 Pour approfondir dans les Analyses Transversales :**
-> - **Analyse constitutionnelle de la privatisation de l'audiovisuel public (86-217 DC)** : [01. Échelle de Verrou Juridique](/p1_echelle_de_verrou_juridique_&_faisabilite_institutionnelle)
-> - **Tableau budgétaire Culture & Médias** : [Tableau Exhaustif Global (Section 1 & Section 10)](/TABLEAU_OFFICIEL_RN_2027#section-10)
+> - **Analyse constitutionnelle de la privatisation de l'audiovisuel public (86-217 DC)** : [01. Échelle de Verrou Juridique](https://audit-rn2027.fr/p1_echelle_de_verrou_juridique_&_faisabilite_institutionnelle)
+> - **Tableau budgétaire Culture & Médias** : [Tableau Exhaustif Global (Section 1 & Section 10)](https://audit-rn2027.fr/TABLEAU_OFFICIEL_RN_2027#section-10)
 
 
 ================================================================================
@@ -1936,9 +1936,9 @@ Le Rassemblement national fait de la **réindustrialisation par le « patriotism
 
 > [!TIP]
 > **🔗 Pour approfondir dans les Analyses Transversales :**
-> - **Les 6 contradictions internes majeures du programme économique** : [05. Tensions et Contradictions Internes](/p5_tensions_et_contradictions_internes)
-> - **Coût du non-Schengen et leçons du Brexit (-4 % de PIB)** : [02. Retours d'Expérience Empiriques (Cas 6)](/p2_les_retours_d_experience_empiriques#cas-6)
-> - **Bilan macro-économique consolidé (Dépenses vs Économies)** : [Tableau Exhaustif Global (Section 13)](/TABLEAU_OFFICIEL_RN_2027#section-13)
+> - **Les 6 contradictions internes majeures du programme économique** : [05. Tensions et Contradictions Internes](https://audit-rn2027.fr/p5_tensions_et_contradictions_internes)
+> - **Coût du non-Schengen et leçons du Brexit (-4 % de PIB)** : [02. Retours d'Expérience Empiriques (Cas 6)](https://audit-rn2027.fr/p2_les_retours_d_experience_empiriques#cas-6)
+> - **Bilan macro-économique consolidé (Dépenses vs Économies)** : [Tableau Exhaustif Global (Section 13)](https://audit-rn2027.fr/TABLEAU_OFFICIEL_RN_2027#section-13)
 
 
 ================================================================================
@@ -2053,9 +2053,9 @@ Le Rassemblement national a abandonné la sortie de l'Union européenne et de l'
 
 > [!TIP]
 > **🔗 Pour approfondir dans les Analyses Transversales :**
-> - **Débat contradictoire complet sur les 11 Md€ du budget de l'UE** : [04. Débat Contradictoire Complet (Débat 6)](/p4_debat_contradictoire_complet#debat-6)
-> - **Dilemme géopolitique et industriel de défense** : [05. Tensions et Contradictions Internes (Tension 6)](/p5_tensions_et_contradictions_internes#tension-6)
-> - **Bilan économique du Brexit (-4 % de PIB)** : [02. Retours d'Expérience Empiriques (Cas 6)](/p2_les_retours_d_experience_empiriques#cas-6)
+> - **Débat contradictoire complet sur les 11 Md€ du budget de l'UE** : [04. Débat Contradictoire Complet (Débat 6)](https://audit-rn2027.fr/p4_debat_contradictoire_complet#debat-6)
+> - **Dilemme géopolitique et industriel de défense** : [05. Tensions et Contradictions Internes (Tension 6)](https://audit-rn2027.fr/p5_tensions_et_contradictions_internes#tension-6)
+> - **Bilan économique du Brexit (-4 % de PIB)** : [02. Retours d'Expérience Empiriques (Cas 6)](https://audit-rn2027.fr/p2_les_retours_d_experience_empiriques#cas-6)
 
 
 ================================================================================
@@ -2153,9 +2153,9 @@ Fort de ses scores électoraux très élevés dans les départements et régions
 
 > [!TIP]
 > **🔗 Pour approfondir dans les Analyses Transversales :**
-> - **Analyse du verrou constitutionnel sur le droit du sol (2023-863 DC)** : [01. Échelle de Verrou Juridique](/p1_echelle_de_verrou_juridique_&_faisabilite_institutionnelle)
-> - **Incidence distributive sur les ménages modestes (D1-D3)** : [03. Matrice des Impacts Distributifs](/p3_matrice_des_impacts_distributifs)
-> - **Risque de compensation européenne sur les fonds agricoles et régionaux (Arrêt *Turów*)** : [Dossier 13 : Union Européenne & Défense](/08_international_defense_ue)
+> - **Analyse du verrou constitutionnel sur le droit du sol (2023-863 DC)** : [01. Échelle de Verrou Juridique](https://audit-rn2027.fr/p1_echelle_de_verrou_juridique_&_faisabilite_institutionnelle)
+> - **Incidence distributive sur les ménages modestes (D1-D3)** : [03. Matrice des Impacts Distributifs](https://audit-rn2027.fr/p3_matrice_des_impacts_distributifs)
+> - **Risque de compensation européenne sur les fonds agricoles et régionaux (Arrêt *Turów*)** : [Dossier 13 : Union Européenne & Défense](https://audit-rn2027.fr/08_international_defense_ue)
 
 
 ================================================================================
